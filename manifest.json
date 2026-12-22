@@ -1,6 +1,6 @@
 {
  "name": "Mix Box Chips Pyxel",
- "short_name": "mixboxchipspyxel",
+ "short_name": "Mix Box Chips Pyxel",
  "start_url": "./index.html",
  "scope": "./",
  "display": "standalone",
