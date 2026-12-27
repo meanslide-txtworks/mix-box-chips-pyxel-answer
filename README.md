@@ -14,7 +14,7 @@ Pyxelで制作した **Mix Box Chips** のWeb版（PWA対応）です。
 
 | タイトル / 全体画面 |プレイ中の様子1 |プレイ中の様子2 |
 | --- | --- | --- |
-| ![タイトル画面] (assets/screen-title.png)|![プレイ画面](assets/screen-play01.png) |![プレイ画面](assets/screen-play02.png) |
+| ![タイトル画面](assets/screen-title.png)|![プレイ画面](assets/screen-play01.png) |![プレイ画面](assets/screen-play02.png) |
 
 
 ## 概要・遊び方
