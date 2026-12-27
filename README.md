@@ -8,9 +8,9 @@ Pyxelで制作した **Mix Box Chips** のWeb版（PWA対応）です。
 
 ## スクリーンショット
 
-| タイトル / 全体画面 | プレイ中の様子 |
+| タイトル / 全体画面 |
 | --- | --- |
-| ![タイトル画面](assets/screen-title.png) | ![プレイ画面](assets/screen-play.png) |
+| ![タイトル画面](assets/screen-title.png) |
 
 ## 概要・遊び方
 
